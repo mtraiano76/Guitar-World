@@ -1,3 +1,9 @@
+/* GUITAR WORLD — Paleta original y nuevas tipografías */
+:root {
+    --fuente-titulos: 'Bebas Neue', sans-serif;
+    --fuente-texto: 'Montserrat', sans-serif;
+}
+
 /* =========================================
    RESET
 ========================================= */
@@ -6,10 +12,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Franklin Gothic Medium',
-        'Arial Narrow',
-        Arial,
-        sans-serif;
+    font-family: var(--fuente-texto);
 }
 
 html {
@@ -67,7 +70,7 @@ body {
 .logo {
     color: white;
 
-    font-family: 'Bangers', cursive;
+    font-family: var(--fuente-titulos);
 
     font-size: 45px;
     font-weight: bold;
@@ -78,12 +81,12 @@ body {
 }
 
 .logo span {
-    font-family: 'Bangers', cursive;
+    font-family: var(--fuente-titulos);
     color: white;
 }
 
 .logo strong {
-    font-family: 'Bangers', cursive;
+    font-family: var(--fuente-titulos);
     color: #e50914;
 }
 
@@ -103,7 +106,7 @@ body {
 
     text-decoration: none;
 
-    font-family: 'Bangers', cursive;
+    font-family: var(--fuente-titulos);
 
     font-size: 25px;
     font-weight: 500;
@@ -527,7 +530,7 @@ body {
 }
 
 .resenas-titulo h2 {
-    font-family: "Bangers", cursive;
+    font-family: var(--fuente-titulos);
 
     font-size: 45px;
 
@@ -1508,4 +1511,30 @@ textarea:focus-visible {
         transition: none !important;
     }
 
+}
+
+/* =========================================
+   AJUSTES TIPOGRÁFICOS
+========================================= */
+.logo, .logo span, .logo strong,
+.nav-links a, .inicio h1, .inicio h1 strong,
+.titulo-seccion h2, .resenas-titulo h2, .resenas-titulo h2 strong,
+.contacto-info h2, .contacto-info h2 strong, .carrito-header h2 {
+    font-family: var(--fuente-titulos);
+    font-weight: 400;
+}
+.nav-links { margin: 0; padding-left: 0; }
+.inicio h1 { letter-spacing: 1.5px; }
+.titulo-seccion h2 { letter-spacing: 1px; }
+.info-producto h3, .resena-top h3, .carrito-item-info h4 { font-weight: 600; }
+.info-producto p, .carrito-footer h3 { font-weight: 700; }
+.info-producto button, .carrito-footer button { font-size: 13px; font-weight: 600; }
+
+/* Ajuste del menú para las nuevas fuentes en tablets. */
+@media (min-width: 601px) and (max-width: 760px) {
+    .navbar { padding: 0 3%; }
+    .navbar .logo { font-size: 32px; }
+    .nav-links { gap: 12px; }
+    .nav-links a { font-size: 19px; }
+    .btn-carrito { padding: 6px 8px; font-size: 16px; }
 }
